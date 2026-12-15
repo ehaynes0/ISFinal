@@ -1,0 +1,162 @@
+/* Custom styles for fromscratch.html. Edit these values to make the page yours. */
+:root {
+    --ocean: #075b70;
+    --deep-ocean: #073b4c;
+    --sand: #fff7e8;
+    --coral: #e8755b;
+    --ink: #19333b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #d8f0ed;
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.7;
+}
+
+.site-header {
+    padding: 5rem 1.5rem;
+    background: linear-gradient(135deg, var(--deep-ocean), var(--ocean));
+    color: white;
+    text-align: center;
+}
+
+.site-header h1 {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(3rem, 10vw, 6rem);
+    letter-spacing: 0.12em;
+}
+
+.eyebrow {
+    margin: 0 0 0.5rem;
+    color: #ffe0a6;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.header-subtitle {
+    margin: 0.5rem 0 1.5rem;
+    font-size: 1.2rem;
+}
+
+.jump-link,
+.site-footer a {
+    color: white;
+}
+
+.jump-link {
+    display: inline-block;
+    padding: 0.55rem 1rem;
+    border: 1px solid white;
+    border-radius: 999px;
+    text-decoration: none;
+}
+
+main {
+    width: min(900px, 92%);
+    margin: 2rem auto 4rem;
+}
+
+.content-card {
+    margin: 1.5rem 0;
+    padding: clamp(1.25rem, 4vw, 2.5rem);
+    border-radius: 16px;
+    background-color: var(--sand);
+    box-shadow: 0 8px 24px rgb(7 59 76 / 12%);
+}
+
+.content-card h2,
+.site-footer h2 {
+    margin-top: 0;
+    color: var(--deep-ocean);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.content-card a {
+    color: var(--ocean);
+}
+
+li {
+    margin: 0.35rem 0;
+}
+
+.image-card img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 480px;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.caption {
+    margin-bottom: 0;
+    color: #52666a;
+    font-size: 0.9rem;
+}
+
+.embed-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: #dce8e7;
+}
+
+.embed-frame iframe {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.tableau-frame {
+    min-height: 500px;
+    aspect-ratio: auto;
+}
+
+.site-footer {
+    padding: 2.5rem 1rem;
+    background-color: var(--deep-ocean);
+    color: white;
+    text-align: center;
+}
+
+.site-footer h2 {
+    color: white;
+}
+
+.site-footer nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+
+.site-footer p {
+    margin-bottom: 0;
+    color: #d5e7e9;
+}
+
+@media (max-width: 600px) {
+    .site-header {
+        padding: 3.5rem 1rem;
+    }
+
+    .tableau-frame {
+        min-height: 400px;
+    }
+}
